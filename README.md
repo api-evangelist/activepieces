@@ -72,7 +72,7 @@ Activepieces is an open-source, no-code automation platform that enables users t
 
 Everything profiled for Activepieces is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/activepieces/](https://apis.io/providers/activepieces/)** — or go straight to one of the APIs or properties below.
 
-### APIs (25)
+### APIs (30)
 
 - [Activepieces Flow Runs API](https://apis.io/apis/activepieces/activepieces-flow-runs-api/) — Access execution history and run details
 - [Activepieces Flows API](https://apis.io/apis/activepieces/activepieces-flows-api/) — Manage automation workflows
@@ -99,6 +99,11 @@ Everything profiled for Activepieces is published on APIs.io rather than in this
 - [Activepieces Tables API](https://apis.io/apis/activepieces/activepieces-tables-api/) — The tables API from Activepieces — 8 operation(s) for tables.
 - [Activepieces User Invitations API](https://apis.io/apis/activepieces/activepieces-user-invitations-api/) — The user-invitations API from Activepieces — 2 operation(s) for user-invitations.
 - [Activepieces Variables API](https://apis.io/apis/activepieces/activepieces-variables-api/) — The variables API from Activepieces — 2 operation(s) for variables.
+- [Activepieces AI Capabilities API](https://apis.io/apis/activepieces/activepieces-ai-capabilities-api/) — The ai-capabilities API from Activepieces — 2 operation(s) for ai-capabilities.
+- [Activepieces AI Model Tiers API](https://apis.io/apis/activepieces/activepieces-ai-model-tiers-api/) — The ai-model-tiers API from Activepieces — 4 operation(s) for ai-model-tiers.
+- [Activepieces AI Providers API](https://apis.io/apis/activepieces/activepieces-ai-providers-api/) — The ai-providers API from Activepieces — 7 operation(s) for ai-providers.
+- [Activepieces AI Usage API](https://apis.io/apis/activepieces/activepieces-ai-usage-api/) — The ai-usage API from Activepieces — 3 operation(s) for ai-usage.
+- [Activepieces Platform Configuration API](https://apis.io/apis/activepieces/activepieces-platform-configuration-api/) — The platform-configuration API from Activepieces — 1 operation(s) for platform-configuration.
 
 ### Published properties
 
@@ -116,35 +121,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Activepieces Agentic Access](https://apis.io/agentic-access/activepieces/activepieces-agentic-access/)
 
-#### JSON Schema (25)
+#### JSON Schema (31)
 
 The data models the API reads and writes.
 
+- [app-connection](https://apis.io/schemas/activepieces/activepieces-app-connection/)
 - [Connection](https://apis.io/schemas/activepieces/activepieces-connection/)
 - [ConnectionList](https://apis.io/schemas/activepieces/activepieces-connection-list/)
 - [CreateFlowRequest](https://apis.io/schemas/activepieces/activepieces-create-flow-request/)
 - [CreateFolderRequest](https://apis.io/schemas/activepieces/activepieces-create-folder-request/)
 - [CreateProjectRequest](https://apis.io/schemas/activepieces/activepieces-create-project-request/)
 - [CreateTemplateRequest](https://apis.io/schemas/activepieces/activepieces-create-template-request/)
+- [embeddingInput](https://apis.io/schemas/activepieces/activepieces-embedding-input/)
 - [Flow](https://apis.io/schemas/activepieces/activepieces-flow/)
 - [FlowList](https://apis.io/schemas/activepieces/activepieces-flow-list/)
 - [FlowRun](https://apis.io/schemas/activepieces/activepieces-flow-run/)
 - [FlowRunList](https://apis.io/schemas/activepieces/activepieces-flow-run-list/)
 - [Folder](https://apis.io/schemas/activepieces/activepieces-folder/)
 - [FolderList](https://apis.io/schemas/activepieces/activepieces-folder-list/)
+- [git-repo](https://apis.io/schemas/activepieces/activepieces-git-repo/)
 - [Piece](https://apis.io/schemas/activepieces/activepieces-piece/)
 - [Project](https://apis.io/schemas/activepieces/activepieces-project/)
 - [ProjectList](https://apis.io/schemas/activepieces/activepieces-project-list/)
+- [project-release](https://apis.io/schemas/activepieces/activepieces-project-release/)
 - [QueueMetrics](https://apis.io/schemas/activepieces/activepieces-queue-metrics/)
 - [Template](https://apis.io/schemas/activepieces/activepieces-template/)
 - [TemplateList](https://apis.io/schemas/activepieces/activepieces-template-list/)
 - [UpdateFlowRequest](https://apis.io/schemas/activepieces/activepieces-update-flow-request/)
 - [UpdateFolderRequest](https://apis.io/schemas/activepieces/activepieces-update-folder-request/)
 - [UpdateProjectRequest](https://apis.io/schemas/activepieces/activepieces-update-project-request/)
-- [UpdateUserRequest](https://apis.io/schemas/activepieces/activepieces-update-user-request/)
-- [UpsertConnectionRequest](https://apis.io/schemas/activepieces/activepieces-upsert-connection-request/)
-- [User](https://apis.io/schemas/activepieces/activepieces-user/)
-- [UserList](https://apis.io/schemas/activepieces/activepieces-user-list/)
+- …and 6 more published on APIs.io
 
 #### JSON Structure (25)
 
@@ -248,19 +254,21 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Activepieces Event Destinations Api Certification Overlay](https://apis.io/overlays/activepieces/activepieces-event-destinations-api-certification-overlay/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Activepieces — jsonschema rules](https://apis.io/rules/activepieces/activepieces-jsonschema-spectral-rules/)
+- [Activepieces API Rules](https://apis.io/rules/activepieces/activepieces-rules/)
 - [Activepieces API Rules](https://apis.io/rules/activepieces/activepieces-spectral-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Activepieces Authentication](https://apis.io/security/activepieces/activepieces-authentication/)
 - [Activepieces Domain Security](https://apis.io/security/activepieces/activepieces-domain-security/)
+- [Activepieces Trust Center](https://apis.io/security/activepieces/activepieces-trust-center/)
 
 #### Plans and pricing (2)
 
@@ -288,31 +296,35 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.activepieces.com/)
 - [Documentation](https://www.activepieces.com/docs/)
 - [Getting started](https://www.activepieces.com/docs/getting-started/introduction)
+- [API reference](https://www.activepieces.com/docs/install/reference/limits)
 - [Pricing](https://www.activepieces.com/pricing)
 - [Blog](https://www.activepieces.com/solutions/engineering)
+- [Compliance](https://www.activepieces.com/security)
+- [Terms of service](https://www.activepieces.com/terms)
+- [Privacy policy](https://www.activepieces.com/privacy)
 - [GitHub](https://github.com/activepieces)
 - [Status](https://status.activepieces.com/)
 
 ## API Evangelist rating
 
-**Kin Score 56.5** — strong · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 40.5** — developing · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 60.2 |
+| Discoverability | 68.3 |
+| Contract quality | 33.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 47.6 |
+| Operational transparency | 44.7 |
 | Developer ergonomics | 53.6 |
-| Access clarity | 40.4 |
+| Access clarity | 18.4 |
 
-**Agent readiness 32.4** — agent-ready
+**Agent readiness 33.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | documented (partial credit) |
+| Reversibility Documented | — |
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
@@ -330,11 +342,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
-| Operation Distinctiveness | — |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
